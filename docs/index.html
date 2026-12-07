@@ -121,6 +121,9 @@ figcaption{font-size:12.5px;color:var(--dust);text-align:center;margin-top:10px}
 
 /* compare */
 .tablewrap{overflow-x:auto;margin-top:22px;border:1px solid var(--rule);border-radius:18px;background:var(--night)}
+.tablewrap:focus-visible{outline:2px solid var(--rim);outline-offset:3px}
+.swipehint{display:none;margin-top:10px;font:500 12px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--haze)}
+@media (max-width:700px){.swipehint{display:block}.tablewrap{background:linear-gradient(to right,var(--night) 30%,rgba(15,13,20,0)) left/40px 100% no-repeat local,linear-gradient(to left,var(--night) 30%,rgba(15,13,20,0)) right/40px 100% no-repeat local,linear-gradient(to left,rgba(232,38,63,.28),rgba(232,38,63,0)) right/18px 100% no-repeat scroll,var(--night)}}
 table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
 th,td{padding:13px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
 tr:last-child td{border-bottom:0}
@@ -239,7 +242,8 @@ footer .mini{width:36px;height:36px;border-radius:50%;background:center/cover;fl
   <div class="eyebrow">How it compares</div>
   <h2>Akasha next to the usual picks.</h2>
   <p class="sub">The fair version: the big apps are polished products with teams behind them. Akasha's edge is privacy and price.</p>
-  <div class="tablewrap">
+  <p class="swipehint" aria-hidden="true">Swipe sideways for Superwhisper and Apple Dictation →</p>
+  <div class="tablewrap" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways">
     <table>
       <thead><tr><th></th><th class="us">AKASHA</th><th>WISPR FLOW</th><th>SUPERWHISPER</th><th>APPLE DICTATION</th></tr></thead>
       <tbody>
@@ -275,7 +279,8 @@ footer .mini{width:36px;height:36px;border-radius:50%;background:center/cover;fl
   <div class="eyebrow">Don't take my word for it</div>
   <h2>Everything Akasha connects to.</h2>
   <p class="sub">Your voice and your words are never sent anywhere. Akasha goes online only for the things below, and you can check that yourself.</p>
-  <div class="tablewrap nettable">
+  <p class="swipehint" aria-hidden="true">Swipe sideways for what's sent →</p>
+  <div class="tablewrap nettable" tabindex="0" role="region" aria-label="Connections table, scrolls sideways">
     <table>
       <thead><tr><th>Where</th><th>When</th><th>What's sent</th></tr></thead>
       <tbody>
